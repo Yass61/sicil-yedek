@@ -1,3 +1,3 @@
-ana depo commit: 32b5b162c3fce8d60e3bad9af67ff2315e1ed643
-veritabani dokumu (sikistirilmamis) sha256: b8453e1d8401fe3e8349717fb592644b1e9f1291ea4869c6b6b458479e1da5ec
+ana depo commit: 67c75e23a71d245d87bfd3d47e84c43fc55e3dbf
+veritabani dokumu (sikistirilmamis) sha256: 9ed2c079dc66e65ecf6b65f69ca0ba3de006992213cf0e5f268f7f3ff7c21a1a
 senaryolar bu depoda YOK: ana depoda surumlenir (KAPI1_SENARYO/, bolumler/*/senaryo/).
